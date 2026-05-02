@@ -70,7 +70,7 @@ Cardiovascular Disease Prediction
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-monarchdev14-orange?style=for-the-badge\&logo=leetcode)](https://leetcode.com/u/monarchdev14/)
 
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-94-blue)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-95-blue)
 
 ---
 
